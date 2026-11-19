@@ -1,0 +1,9 @@
+{
+  "name": "lift-express-postgres",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lift's plan demo: an Express app that counts visits in Postgres.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "5.1.0", "pg": "8.16.3" }
+}
