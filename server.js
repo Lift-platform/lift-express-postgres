@@ -21,7 +21,7 @@ app.get("/", async (_request, response) => {
   const visits = rows[0].visits;
   // Signed with SESSION_SECRET, to show a generated secret reached the app.
   const signature = crypto.createHmac("sha256", process.env.SESSION_SECRET).update(String(visits)).digest("hex");
-  response.json({ visits, signature: signature.slice(0, 12), admin: process.env.ADMIN_EMAIL ?? null });
+  response.json({ message: "Hello from the Lift demo", visits, signature: signature.slice(0, 12), admin: process.env.ADMIN_EMAIL ?? null });
 });
 
 const port = Number(process.env.PORT ?? 3000);
